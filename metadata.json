@@ -1,0 +1,10 @@
+{
+  "name": "FaceSense AI",
+  "description": "Real-Time Monocular Face Distance & Angle Estimation Using a Single Camera",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
