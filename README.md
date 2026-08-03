@@ -1,20 +1,20 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🔬 FaceSense5 (FaceScope)
 
-# Run and deploy your AI Studio app
+[![Live Demo](https://img.shields.io/badge/Live_Demo-face--scope.vercel.app-000000?style=for-the-badge&logo=vercel)](https://face-scope.vercel.app/)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-facesense5-181717?style=for-the-badge&logo=github)](https://github.com/dharunmani2007-byte/facesense5)
 
-This contains everything you need to run your app locally.
+## 📌 Project Overview
 
-View your app in AI Studio: https://ai.studio/apps/bf730108-a028-499b-b0fd-026077e8ba3e
+**FaceSense5** is an AI-powered web application that leverages advanced visual intelligence and machine learning models to analyze facial attributes and features in real-time.
 
-## Run Locally
+- 🌐 **Live Application**: [https://face-scope.vercel.app/](https://face-scope.vercel.app/)
+- 👤 **Developer**: [dharunmani2007-byte](https://github.com/dharunmani2007-byte)
 
-**Prerequisites:**  Node.js
+---
 
+## ✨ Key Features
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- 🧠 **AI Facial Analysis**: Powered by Google AI / Gemini models.
+- ⚡ **Real-Time Processing**: Instant visual assessment and attribute detection.
+- 📱 **Responsive UI**: Optimized for all devices.
+- 🚀 **Cloud Deployed**: Hosted on Vercel.
